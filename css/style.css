@@ -344,3 +344,5 @@ html:not(.js) .tick path{stroke-dashoffset:0}
   .tick path{stroke-dashoffset:0}
   .screen{display:none}
 }
+
+.area__more{margin-top:1rem;font-size:.92rem}
