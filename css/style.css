@@ -287,7 +287,7 @@ html:not(.js) .tick path{stroke-dashoffset:0}
 .foot__small a{color:var(--g1)}
 
 /* ---------- Botão flutuante (compacto) ---------- */
-.fab{position:fixed;right:1.1rem;bottom:calc(1.1rem + env(safe-area-inset-bottom));z-index:500;display:grid;place-items:center;width:3.6rem;height:3.6rem;border:0;border-radius:50%;background:var(--cr);color:var(--c1);box-shadow:0 14px 30px -8px rgba(0,0,0,.7);transform:scale(0);transition:transform .55s var(--ease)}
+.fab{position:fixed;right:1.1rem;bottom:calc(1.1rem + env(safe-area-inset-bottom));z-index:500;display:grid;place-items:center;width:3.6rem;height:3.6rem;border:0;border-radius:50%;background:#25D366;color:#fff;box-shadow:0 14px 30px -8px rgba(0,0,0,.7);transform:scale(0);transition:transform .55s var(--ease)}
 .fab svg{width:26px;height:26px;fill:currentColor}
 .fab.show{transform:none}
 

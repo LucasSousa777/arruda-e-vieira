@@ -82,7 +82,7 @@
     const max = root.scrollHeight - vh;
     bar.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
     top.classList.toggle('stuck', y > 40);
-    fab.classList.toggle('show', y > vh * 0.9 && !contactVisible);
+    fab.classList.toggle('show', !contactVisible);
 
     // propósito: cena fixa, as palavras acendem e o monograma se afasta
     const mr = maniSec.getBoundingClientRect();
