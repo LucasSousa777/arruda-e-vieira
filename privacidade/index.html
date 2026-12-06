@@ -14,6 +14,15 @@
 <meta property="og:url" content="https://arrudaevieira.adv.br/privacidade/">
 <meta property="og:image" content="https://arrudaevieira.adv.br/assets/og.jpg">
 <link rel="icon" type="image/webp" href="/assets/logo.webp">
+<!-- Google Analytics 4: consentimento negado até a pessoa aceitar na faixa de cookies (js/consentimento.js) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){var c=null;try{c=localStorage.getItem('av-cookies')}catch(e){}
+gtag('consent','default',{analytics_storage:c==='granted'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});})();
+gtag('set','ads_data_redaction',true);
+gtag('js',new Date());gtag('config','G-76XDS9VK00');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-76XDS9VK00"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -39,8 +48,9 @@
 </ul>
 
 <h2>Que dados recebemos</h2>
-<p>Este site não tem formulário de cadastro, não pede login e não usa ferramentas de estatística nem de anúncios. Os dados chegam até nós só quando você decide entrar em contato:</p>
+<p>Este site não tem formulário de cadastro, não pede login e não usa ferramentas de anúncios. Recebemos dados de dois jeitos:</p>
 <ul class="dots">
+<li><strong>Estatísticas de visita (Google Analytics), só se você aceitar:</strong> páginas vistas, de onde a visita veio (por exemplo, uma busca no Google ou o Instagram), cidade aproximada, tipo de aparelho e navegador, e se você tocou num botão do WhatsApp. Esses dados não mostram o seu nome nem o seu telefone. Se você recusar, o Google recebe só sinais anônimos, sem cookies, que servem para estimar o total de visitas.</li>
 <li><strong>Pelo WhatsApp:</strong> ao tocar no botão, você é levado ao WhatsApp com uma mensagem pronta. Na conversa recebemos o seu nome, o seu número de telefone e o que você escolher contar sobre o seu caso.</li>
 <li><strong>Pelo e-mail:</strong> recebemos o seu endereço de e-mail, o seu nome e o que você escrever na mensagem.</li>
 </ul>
@@ -51,6 +61,7 @@
 <li>Responder ao seu contato e agendar o atendimento.</li>
 <li>Entender o seu caso e, se você contratar o escritório, prestar o serviço jurídico.</li>
 <li>Cumprir obrigações legais e as regras da advocacia.</li>
+<li>Com as estatísticas de visita, entender quais páginas ajudam as pessoas e melhorar o site.</li>
 </ul>
 <p>Não vendemos os seus dados e não enviamos propaganda sem você pedir. Tudo o que você conta às advogadas é protegido também pelo sigilo profissional, previsto no Estatuto da Advocacia e da OAB.</p>
 
@@ -58,6 +69,7 @@
 <p>Não repassamos os seus dados para outras empresas. Alguns serviços de terceiros, porém, fazem parte do caminho:</p>
 <ul class="dots">
 <li><strong>WhatsApp (Meta):</strong> a conversa acontece no aplicativo do WhatsApp, que segue a política de privacidade da própria Meta.</li>
+<li><strong>Google Analytics (Google):</strong> recebe as estatísticas de visita descritas acima, só se você aceitar os cookies. O Google trata esses dados como operador, seguindo os termos de tratamento de dados do Google Analytics. Não usamos esses dados para anúncios.</li>
 <li><strong>Google:</strong> as fontes de letra deste site vêm do Google Fonts. Para entregá-las, o Google recebe o endereço IP do seu aparelho. Se você abrir o endereço do escritório no Google Maps, vale a política de privacidade do Google.</li>
 <li><strong>Hospedagem:</strong> o site fica hospedado no GitHub Pages, que pode registrar o endereço IP de quem acessa, por segurança.</li>
 <li><strong>Instagram (Meta):</strong> se você tocar no link do nosso perfil, sai deste site e passa a valer a política do Instagram.</li>
@@ -68,10 +80,12 @@
 <ul class="dots">
 <li><strong>Se você não virar cliente:</strong> guardamos a conversa por até 12 meses depois do último contato. Depois disso, ela é apagada.</li>
 <li><strong>Se você contratar o escritório:</strong> guardamos os dados enquanto durar o serviço e, depois, pelo tempo que a lei e as regras da advocacia exigem.</li>
+<li><strong>Estatísticas de visita:</strong> ficam no Google Analytics por até 14 meses. Depois disso, sobram só números somados, sem dados de cada visita.</li>
 </ul>
 
-<h2>Cookies</h2>
-<p>Este site não usa cookies de estatística, de publicidade nem de rastreamento.</p>
+<h2 id="cookies">Cookies</h2>
+<p>Cookies são pequenos arquivos que o site guarda no seu navegador. Este site não usa cookies de publicidade. Ele só usa os cookies do Google Analytics, e apenas se você tocar em "Aceitar" na faixa que aparece na primeira visita. Esses cookies duram até 2 anos, a menos que você os apague no navegador.</p>
+<p>A sua escolha fica salva no seu navegador. Para mudar de ideia a qualquer momento, <a href="#" data-cookies>toque aqui e escolha de novo</a>.</p>
 
 <h2>Seus direitos</h2>
 <p>Pela LGPD, você pode pedir a qualquer momento:</p>
@@ -80,7 +94,7 @@
 <li>para corrigir dados errados ou desatualizados;</li>
 <li>para apagar os seus dados, quando a lei não obrigar a guardá-los;</li>
 <li>para saber com quem os seus dados foram compartilhados;</li>
-<li>para retirar uma autorização que você tenha dado.</li>
+<li>para retirar uma autorização que você tenha dado, como a dos cookies.</li>
 </ul>
 
 <h2>Como fazer o seu pedido</h2>
@@ -97,5 +111,6 @@
   <p class="foot__small"><a href="/privacidade/">Política de privacidade</a></p>
   <p class="foot__small">© 2026 Arruda &amp; Vieira Advocacia e Consultoria Jurídica</p>
 </footer>
+<script src="/js/consentimento.js" defer></script>
 </body>
 </html>
