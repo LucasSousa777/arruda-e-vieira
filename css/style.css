@@ -3,6 +3,9 @@
    nogueira), papel quente e café com leite. Sem dourado.
    Movimento só em transform/opacity.
    ========================================================= */
+/* Fontes servidas pelo próprio site (antes vinham do Google Fonts): sem conexão extra antes da foto do topo */
+@font-face{font-family:'Aboreto';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/aboreto-latin.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:300 600;font-display:swap;src:url(/assets/fonts/outfit-latin.woff2) format('woff2')}
 :root{
   --c1:#1F140F;      /* espresso */
   --c1b:#150C09;
